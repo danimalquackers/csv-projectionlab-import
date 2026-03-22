@@ -128,6 +128,11 @@ PROJECTIONLAB_API_KEY="your-api-key" node index.js -i Balances.csv -m accounts.j
 })();
 ```
 
+## References & Acknowledgments
+
+- **Inspiration**: This project was inspired by [georgeck/projectionlab-monarchmoney-import](https://github.com/georgeck/projectionlab-monarchmoney-import).
+- **API Documentation**: [ProjectionLab Plugin API (`.updateAccount`)](https://app.projectionlab.com/docs/module-PluginAPI.html#.updateAccount)
+
 ---
 
 **AI Disclosure**: This tool and its documentation were generated with the assistance of an AI coding assistant.
