@@ -1,0 +1,8 @@
+{
+    "_comment": "Map each account name from your CSV to its ProjectionLab account ID.",
+    "_comment2": "Debt accounts should prefix their ID with a minus sign (-). Map to 'skip', 'ignore', or 'manual' to skip an account.",
+    "Roth IRA": "24b7048f-5e31-4909-811e-b0a674f14bcc",
+    "401k": "a7cc5c7b-c375-480f-90a6-1be536582887",
+    "Visa Card": "-b460d34f-8c40-4c2d-9303-a0a3f3a4b180",
+    "Emergency Fund": "skip"
+}

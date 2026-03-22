@@ -1,0 +1,20 @@
+{
+  "name": "csv-projectionlab-import",
+  "version": "1.0.0",
+  "description": "CLI tool to convert account balance CSV exports into ProjectionLab Plugin API console scripts",
+  "main": "index.js",
+  "bin": {
+    "csv-projectionlab-import": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-parse": "^5.5.6"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
